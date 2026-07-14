@@ -16,4 +16,15 @@
         <toolWindow factoryClass="com.github.alexvovchenko2.aiagentjbplugin.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
         <postStartupActivity implementation="com.github.alexvovchenko2.aiagentjbplugin.startup.MyProjectActivity" />
     </extensions>
+
+    <actions>
+        <action id="example.AskAgent"
+                class="example.AskAgentAction"
+                text="Спросить AI Агента"
+                description="Отправить выделенный код локальному AI-агенту">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt Q"/>
+        </action>
+    </actions>
+
 </idea-plugin>
